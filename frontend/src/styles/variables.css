@@ -1,0 +1,53 @@
+/* ============================================================
+   GS Graphic Studio — CSS Variables & Design Tokens
+   ============================================================ */
+:root {
+  /* --- Colors --- */
+  --color-bg: #07070d;
+  --color-bg-2: #0e0e1a;
+  --color-surface: rgba(255, 255, 255, 0.04);
+  --color-surface-hover: rgba(255, 255, 255, 0.08);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-bright: rgba(255, 255, 255, 0.15);
+
+  /* Brand palette */
+  --primary: #ff6b35;
+  --primary-glow: rgba(255, 107, 53, 0.35);
+  --accent: #c084fc;
+  --accent-glow: rgba(192, 132, 252, 0.3);
+  --sky: #38bdf8;
+  --sky-glow: rgba(56, 189, 248, 0.3);
+  --gold: #fbbf24;
+
+  /* Gradients */
+  --grad-hero: linear-gradient(135deg, #ff6b35 0%, #c084fc 50%, #38bdf8 100%);
+  --grad-card: linear-gradient(135deg, rgba(255,107,53,0.1) 0%, rgba(192,132,252,0.08) 100%);
+  --grad-reel: linear-gradient(180deg, transparent 50%, rgba(7,7,13,0.9) 100%);
+
+  /* --- Typography --- */
+  --font-heading: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-accent: 'Space Grotesk', sans-serif;
+
+  /* --- Spacing --- */
+  --section-py: 100px;
+  --section-py-sm: 64px;
+  --container: 1200px;
+  --gutter: 24px;
+
+  /* --- Radii --- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-card: 0 8px 40px rgba(0,0,0,0.4);
+  --shadow-glow-orange: 0 0 40px rgba(255, 107, 53, 0.25);
+  --shadow-glow-purple: 0 0 40px rgba(192, 132, 252, 0.25);
+
+  /* --- Transitions --- */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration: 0.35s;
+}

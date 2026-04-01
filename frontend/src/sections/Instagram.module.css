@@ -1,0 +1,186 @@
+/* ============================================================
+   Instagram.module.css
+   ============================================================ */
+.instagram {
+  position: relative;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  max-width: 520px;
+  margin: 0 auto 60px;
+}
+
+.header .section-subtitle {
+  margin: 0 auto;
+}
+
+/* Cards container */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  background: var(--color-bg);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card);
+  border-color: var(--color-border-bright);
+}
+
+/* Card header */
+.cardHeader {
+  position: relative;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.headerShine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 60%);
+}
+
+.headerEmoji {
+  font-size: 3rem;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.3));
+}
+
+.igIconWrap {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  opacity: 0.8;
+}
+
+/* Card body */
+.cardBody {
+  padding: 24px;
+}
+
+/* Handle row */
+.handleRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.handleName {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.handleNiche {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  font-family: var(--font-accent);
+  margin-top: 2px;
+}
+
+.followers {
+  margin-left: auto;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.followerNum {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.followerLabel {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.3);
+  font-family: var(--font-accent);
+}
+
+/* Post grid */
+.postGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin-bottom: 20px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.post {
+  aspect-ratio: 1;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.postOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.post:hover .postOverlay {
+  opacity: 1;
+}
+
+/* Visit button */
+.visitBtn {
+  width: 100%;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  color: white;
+  font-size: 0.9rem;
+  padding: 14px;
+}
+
+.visitBtn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+}
